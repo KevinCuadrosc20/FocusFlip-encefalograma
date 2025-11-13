@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Flip | Juego de memoria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="splash-screen">
+        <div id="initial-prompt">
+            <h1>🧠 Focus Flip</h1>
+            <p>(Haga clic para comenzar)</p>
+        </div>
+        <div id="start-container" class="hidden">
+            <button id="start-button">Iniciar Juego</button>
+        </div>
+    </div>
+
+    <div class="stats-container">
+        <div id="extra-peek-container">
+            <button id="extra-peek-button" disabled>👁 Vista Extra</button>
+            <span id="extra-peek-count">x3</span>
+        </div>
+        <div id="timer">Tiempo: 120s</div>
+    </div>
+
+    <div id="game-board"></div>
+
+    <div id="win-message" class="overlay hidden">
+        🎉 ¡Ganaste! Nivel de concentración excelente 🧠
+        <button class="restart-button">Reiniciar</button>
+    </div>
+
+    <div id="lose-message" class="overlay hidden">
+        😔 Se acabó el tiempo. Inténtalo otra vez.
+        <button class="restart-button">Reintentar</button>
+    </div>
+
+    <audio id="bg-music" src="sonidos/sonido-de-fondo-portada.mp3" loop></audio>
+    <audio id="correct-sound" src="sonidos/sonido-de-acierto.mp3"></audio>
+    <audio id="error-sound" src="sonidos/sonido-de-error.mp3"></audio>
+    <audio id="flip-sound" src="sonidos/sonido-de-giro-cartas.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
